@@ -1,0 +1,32 @@
+{
+  "name": "plate-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered food photography tool for Chinese restaurants",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:frontend": "pnpm -C frontend dev",
+    "dev:worker": "pnpm -C worker dev",
+    "build:mp": "pnpm -C frontend build:mp-weixin",
+    "build:h5": "pnpm -C frontend build:h5",
+    "deploy:worker": "pnpm -C worker deploy",
+    "deploy:h5": "pnpm -C frontend deploy:h5",
+    "db:migrate": "pnpm -C worker db:migrate",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "keywords": [
+    "food-photography",
+    "ai",
+    "gemini",
+    "uni-app",
+    "cloudflare-workers",
+    "wechat-miniprogram"
+  ],
+  "author": "PlateAI",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

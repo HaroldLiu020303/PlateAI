@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.output/
+build/
+
+# uni-app
+frontend/dist/
+frontend/unpackage/
+
+# Cloudflare
+worker/.wrangler/
+worker/.dev.vars
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Secrets (NEVER commit these)
+*.key
+*.pem
+*.cert
+credentials.json
+
+# WeChat Mini Program
+project.private.config.json
+
+# Memory files (local only)
+memory/
